@@ -5,8 +5,8 @@ import TestimonialCard from "./TestimonialCard";
 import TrustBadge from "./TrustBadge";
 
 const HeroSection = () => {
-  const whatsappCustomerUrl = "https://wa.me/27787914905?text=Hi%2C%20I%20need%20a%20plumber";
-  const whatsappPlumberUrl = "https://wa.me/27787914905?text=Hi%20Quicks.co.za%2C%20I%27m%20a%20plumber";
+  const whatsappCustomerUrl = "https://wa.me/1234567890?text=Hi%20Quicks.co.za";
+  const whatsappPlumberUrl = "https://wa.me/1234567890?text=Hi%20Quicks.co.za%2C%20I%27m%20a%20plumber";
 
   return (
     <section className="min-h-[100dvh] flex flex-col bg-[linear-gradient(135deg,hsl(var(--background))_0%,hsl(142_30%_95%)_100%)]">
@@ -28,13 +28,11 @@ const HeroSection = () => {
             {/* Headline */}
             <div className="space-y-2">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-foreground leading-tight text-balance px-2 sm:px-0">
-                Get up to 5 plumber quotes fast — without calling around
+                Get 5 Plumbers in Your Area{" "}
+                <span className="text-primary">Bidding for Your Job in 90 Seconds</span>
               </h1>
               <p className="text-xs sm:text-sm md:text-base text-muted-foreground max-w-md mx-auto lg:mx-0 px-2 sm:px-0">
-                Local plumbers in your area see your request at the same time. Only the first 5 can contact you — you choose the best.
-              </p>
-              <p className="text-xs sm:text-sm font-medium text-primary px-2 sm:px-0">
-                ⚡ Plumbers respond within minutes — first 5 only
+                Send only 1 message and up to 5 plumbers in your area will bid to give you the best price in at least 90 seconds. Compare quotes instantly. Save money. Choose the best deal — all on WhatsApp.
               </p>
             </div>
 
@@ -48,7 +46,7 @@ const HeroSection = () => {
               >
                 <a href={whatsappCustomerUrl} target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5" />
-                  <span className="whitespace-nowrap">Get plumber quotes on WhatsApp</span>
+                  <span className="whitespace-nowrap">Get 5 Quotes Now (Free)</span>
                 </a>
               </Button>
               <Button
@@ -58,71 +56,57 @@ const HeroSection = () => {
                 asChild
               >
                 <a href={whatsappPlumberUrl} target="_blank" rel="noopener noreferrer">
-                  I'm a plumber → get plumbing jobs
+                  I'm a plumber
                 </a>
               </Button>
             </div>
 
-            {/* WhatsApp Mockup - Mobile: show after CTA */}
-            <div className="flex-shrink-0 flex justify-center mt-4 sm:mt-6 lg:hidden">
-              <WhatsAppMockup />
-            </div>
-
-            {/* Pain Points */}
-            <div className="px-2 sm:px-0">
-              <ul className="flex flex-wrap gap-2 sm:gap-3 justify-center lg:justify-start text-xs sm:text-sm text-muted-foreground">
-                <li>❌ Calling 10 plumbers</li>
-                <li>❌ No answers or late replies</li>
-                <li>❌ Unclear pricing</li>
-                <li>❌ Wasting time comparing</li>
-              </ul>
-            </div>
-
-            {/* How it works (3 steps - micro) */}
-            <div className="px-2 sm:px-0">
-              <div className="space-y-2 sm:space-y-3">
-                <h3 className="text-sm sm:text-base font-semibold text-foreground">How it works</h3>
-                <ol className="space-y-1.5 sm:space-y-2 text-xs sm:text-sm text-muted-foreground">
-                  <li className="flex gap-2">
-                    <span className="font-semibold text-primary">1.</span>
-                    <span>Send one WhatsApp message</span>
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="font-semibold text-primary">2.</span>
-                    <span>Local plumbers get notified instantly</span>
-                  </li>
-                  <li className="flex gap-2">
-                    <span className="font-semibold text-primary">3.</span>
-                    <span>Up to 5 contact you — you choose</span>
-                  </li>
-                </ol>
-              </div>
-            </div>
-
-            {/* Trust Signals */}
+            {/* Trust Badge */}
             <div className="px-2 sm:px-0">
               <TrustBadge />
             </div>
 
-            {/* Reviews */}
+            {/* Testimonials - Mobile: horizontal scroll, Desktop: grid */}
             <div className="px-2 sm:px-0">
-              <div className="space-y-3 sm:space-y-4">
-                <TestimonialCard
-                  quote="I got 4 plumbers calling me within 5 minutes. Picked the best price and it was done the same day."
-                  author=""
-                  role="customer"
-                />
-                <TestimonialCard
-                  quote="These are real customers. No ads, no chasing — I just call and quote."
-                  author=""
-                  role="plumber"
-                />
+              <div className="flex gap-2 sm:gap-3 overflow-x-auto pb-2 lg:grid lg:grid-cols-2 lg:overflow-visible scrollbar-hide -mx-2 sm:mx-0 px-2 sm:px-0">
+                <div className="min-w-[220px] sm:min-w-[240px] lg:min-w-0">
+                  <TestimonialCard
+                    quote="I got 4 quotes in minutes and picked the best one without calling anyone."
+                    author="Thabo"
+                    role="customer"
+                    location="Johannesburg"
+                  />
+                </div>
+                <div className="min-w-[220px] sm:min-w-[240px] lg:min-w-0">
+                  <TestimonialCard
+                    quote="This saved me so much time. I didn't chase plumbers — they came to me."
+                    author="Lerato"
+                    role="customer"
+                    location="Pretoria"
+                  />
+                </div>
+                <div className="min-w-[220px] sm:min-w-[240px] lg:min-w-0">
+                  <TestimonialCard
+                    quote="These are real customers. Whoever responds fast gets the job."
+                    author="Mike"
+                    role="plumber"
+                    location="Sandton"
+                  />
+                </div>
+                <div className="min-w-[220px] sm:min-w-[240px] lg:min-w-0">
+                  <TestimonialCard
+                    quote="I stopped wasting money on ads. This brings serious leads."
+                    author="Kabelo"
+                    role="plumber"
+                    location="Plumbing Business Owner"
+                  />
+                </div>
               </div>
             </div>
           </div>
 
-          {/* Right: WhatsApp Mockup - Desktop */}
-          <div className="hidden lg:flex flex-shrink-0 justify-center">
+          {/* Right: WhatsApp Mockup */}
+          <div className="flex-shrink-0 flex justify-center mt-4 sm:mt-6 lg:mt-0">
             <WhatsAppMockup />
           </div>
         </div>
