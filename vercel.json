@@ -1,7 +1,7 @@
 {
   "functions": {
     "api/wassenger-webhook.ts": {
-      "runtime": "nodejs20.x"
+      "runtime": "@vercel/node"
     }
   }
 }
