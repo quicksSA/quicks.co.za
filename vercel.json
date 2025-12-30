@@ -1,8 +1,1 @@
-{
-  "functions": {
-    "api/wassenger-webhook.ts": {
-      "runtime": "@vercel/node"
-    }
-  }
-}
 
